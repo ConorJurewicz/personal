@@ -3,13 +3,17 @@ body {
     font-family: 'Courier New', Courier, monospace;
     line-height: 1.6;
     margin: 0;
-    margin-left: 400px;
-    margin-right: 400px;
+    margin-left: 200px;
+    margin-right: 200px;
     padding: 0;
     background-color: #ffffff;
     color: #000000;
-    text-align:left;
+
 }
+main{
+  text-align:left;
+}
+
 hr {
   display: block;
   height: 1px;
