@@ -64,6 +64,12 @@ main {
 h1, h2, h3 {
     font-weight: normal;
 }
+h3{
+  text-decoration:underline;
+  text-underline-offset:10px;
+  text-decoration-thickness:1.1px;
+}
+
 
 .centered {
     text-align: center;
