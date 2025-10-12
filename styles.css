@@ -35,6 +35,7 @@ nav ul {
     margin: 0;
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
 }
 
 nav ul li {
@@ -44,6 +45,8 @@ nav ul li {
 nav ul li a {
     color: #000000;
     text-decoration: none;
+    padding: 0.5rem;
+    display: inline-block;
 }
 
 nav ul li a.active {
@@ -73,5 +76,91 @@ h3{
 
 .centered {
     text-align: center;
+}
+
+/* Mobile Responsive Styles */
+@media screen and (max-width: 768px) {
+    body {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+
+    hr {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    header {
+        padding: 0.5rem;
+        margin-top: 0.5rem;
+    }
+
+    nav ul li {
+        margin: 0 0.5rem;
+    }
+
+    nav ul li a {
+        font-size: 0.9rem;
+        padding: 0.3rem;
+    }
+
+    main {
+        margin: 0 1rem 1rem 1rem;
+        padding: 0 0.5rem;
+    }
+
+    h1 {
+        font-size: 1.2rem;
+        word-break: break-word;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        margin-left: 0.5rem;
+        margin-right: 0.5rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 0.3rem 0;
+    }
+
+    nav ul li a {
+        font-size: 0.85rem;
+    }
+
+    main {
+        margin: 0 0.5rem 0.5rem 0.5rem;
+        padding: 0 0.25rem;
+    }
+
+    h1 {
+        font-size: 1rem;
+    }
+
+    h2 {
+        font-size: 0.95rem;
+    }
+
+    h3 {
+        font-size: 0.9rem;
+    }
+
+    p, a {
+        font-size: 0.9rem;
+    }
 }
 
