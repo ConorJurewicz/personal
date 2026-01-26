@@ -226,13 +226,29 @@ p, a {
         font-size: 0.85rem;
     }
 
+    #about {
+        margin-left: 0;
+    }
+
+    .about-header {
+        margin-left: 0;
+    }
+
     .about-content {
         flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .about-text {
+        flex: 1;
+        margin-left: 0;
     }
 
     .image-gallery {
         grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
         gap: 0.75rem;
+        margin-left: 0;
+        margin-right: 0;
     }
 
     .image-gallery img {
@@ -288,13 +304,29 @@ p, a {
         line-height: 1.4;
     }
 
+    #about {
+        margin-left: 0;
+    }
+
+    .about-header {
+        margin-left: 0;
+    }
+
     .about-content {
         flex-direction: column;
+        gap: 1rem;
+    }
+
+    .about-text {
+        flex: 1;
+        margin-left: 0;
     }
 
     .image-gallery {
         grid-template-columns: repeat(2, 1fr);
         gap: 0.5rem;
+        margin-left: 0;
+        margin-right: 0;
     }
 
     .image-gallery img {
