@@ -1,87 +1,83 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects - conorjurewicz.online</title>
+    <title>Projects - Conor Jurewicz</title>
     <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-
     <header>
-        <nav>
+        <nav class="wrap">
+            <a href="/" class="brand">Conor Jurewicz</a>
             <ul>
-                <li><a href="/" >Home</a></li>
-                <li><a href="/blog/">Blog</a></li>
-                <li><a href="/about/">About</a></li>
+                <li><a href="/blog/">Blogs</a></li>
                 <li><a href="/projects/" class="active">Projects</a></li>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/images/">Images</a></li>
             </ul>
         </nav>
-        <hr>
     </header>
 
-    <main>
-        <section id="projects">
-            <div class="ascii-box">
-                <h2>+----------+</h2>
-                <h2>| Projects |</h2>
-                <h2>+----------+</h2>
-            </div>
-            <div class="ascii-box-mobile">
-                <h2>Projects</h2>
-            </div>
-            <h3>> Newark Parking: Parking Lot Manager</h3>
-            <p>> Web app for authenticated employees to manage license plate data via API.</p>
-            <p>> Go, NextJS, C#, TypeScript, HTML/CSS</p>
+    <main class="wrap">
+        <h1>Projects</h1>
 
-            </br>
-
-            <h3>> CISC Degree Scheduler</h3>
-            <p>> Allows students to create an undergraduate degree plan and select a concentration.</p>
-            <p>> React, TypeScript, Git/GitHub</p>
-
-            </br>
-
-            <h3>> APEC Visualizer</h3>
-            <p>> Web interface to perform API requests for data retrieval and mutation.</p>
-            <p>> React, Axios, Git</p>
-
-            </br>
-
-            <h3>> SNAGv</h3>
-            <p>> Produces dynamic GIF visualizations of information spreading across social networks.</p>
-            <p>> Python, Pandas, NetworkX, Git/GitHub</p>
-
-            </br>
-
-            <h3>> Ava: A Voice Assistant</h3>
-            <p>> Voice assistant with ChatGPT integration, text-to-speech, and web automation.</p>
-            <p>> Python, Selenium, Wolframalpha, ChatGPT</p>
-
-            </br>
-
-            <h3>> PlayToh: Art Generation</h3>
-            <p>> Random art generator using common shapes.</p>
-            <p>> C, Cairo, Git/GitHub</p>
-
-            </br>
-
-            <h3>> Parallel Fractal Generation</h3>
-            <p>> Fractal generation using parallel algorithms.</p>
-            <p>> C, CUDA, Git</p>
-
-            </br>
-
-            <h3>> x86 Penetration Testing</h3>
-            <p>> Ethical hacking with ROP Chaining, Buffer Overflows, and ret2libc exploits.</p>
-            <p>> C, Assembly, Python, pwntools, Docker</p>
-
-            </br>
-
-            <p class="disclaimer">For source code, <a href="mailto:jurewiczconor7@gmail.com" class="email-btn">email me</a>.</p>
+        <section>
+            <h3>Newark Parking: Parking Lot Manager</h3>
+            <p>Web app for authenticated employees to manage license plate data via API.</p>
+            <p class="stack">Go, NextJS, C#, TypeScript, HTML/CSS</p>
         </section>
+
+        <section>
+            <h3>CISC Degree Scheduler</h3>
+            <p>Allows students to create an undergraduate degree plan and select a concentration.</p>
+            <p class="stack">React, TypeScript, Git/GitHub</p>
+        </section>
+
+        <section>
+            <h3>APEC Visualizer</h3>
+            <p>Web interface to perform API requests for data retrieval and mutation.</p>
+            <p class="stack">React, Axios, Git</p>
+        </section>
+
+        <section>
+            <h3>SNAGv</h3>
+            <p>Produces dynamic GIF visualizations of information spreading across social networks.</p>
+            <p class="stack">Python, Pandas, NetworkX, Git/GitHub</p>
+        </section>
+
+        <section>
+            <h3>Ava: A Voice Assistant</h3>
+            <p>Voice assistant with ChatGPT integration, text-to-speech, and web automation.</p>
+            <p class="stack">Python, Selenium, Wolframalpha, ChatGPT</p>
+        </section>
+
+        <section>
+            <h3>PlayToh: Art Generation</h3>
+            <p>Random art generator using common shapes.</p>
+            <p class="stack">C, Cairo, Git/GitHub</p>
+        </section>
+
+        <section>
+            <h3>Parallel Fractal Generation</h3>
+            <p>Fractal generation using parallel algorithms.</p>
+            <p class="stack">C, CUDA, Git</p>
+        </section>
+
+        <section>
+            <h3>x86 Penetration Testing</h3>
+            <p>Ethical hacking with ROP Chaining, Buffer Overflows, and ret2libc exploits.</p>
+            <p class="stack">C, Assembly, Python, pwntools, Docker</p>
+        </section>
+
+        <p class="back-link">For source code, <a href="mailto:jurewiczconor7@gmail.com" class="email-btn">email me</a>.</p>
     </main>
+
+    <footer>
+        <div class="wrap">
+            <span>&copy; <span id="year"></span> Conor Jurewicz</span>
+        </div>
+    </footer>
+    <script src="/script.js"></script>
 </body>
 </html>
-
